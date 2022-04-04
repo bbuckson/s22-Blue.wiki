@@ -28,4 +28,14 @@ Once you have logged in, you will be directed to your personal homepage.
 
 ## Adding a Free Block
 
-A _free block_ is a range of time that you specify to allow your friends to know when you are available 
+A _free block_ is a range of time that you specify to allow your friends to know when you are available.
+
+In order to specify a _free block_ click the '+' button on the view. Then select 'Add Time Block'.
+
+You will be directed to a view that will allow you to specify the type of time block. Select 'Free'.
+
+Select the time you'd like the _free block_ to start and the time you'd like it to end. 
+
+Fill remaining optional inputs and select 'Add Time Block'.
+
+You will be directed to your personal calendar where your time block should now be visible.
