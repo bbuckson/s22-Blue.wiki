@@ -24,3 +24,8 @@ A new view will appear that allows you to login using the email and password ass
 Once those credentials have been inputted, select 'Login'. 
 
 Once you have logged in, you will be directed to your personal homepage.
+
+
+## Adding a Free Block
+
+A _free block_ is a range of time that you specify to allow your friends to know when you are available 
