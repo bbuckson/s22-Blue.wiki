@@ -57,3 +57,20 @@ Under 'attendees', search and add any other users you'd like to add to the event
 Finish creating the event by clicking 'Create Event'.
 
 The attendees that were invited will be notified of the new event. You will receive a notification once they accept or deny attending the event.
+
+
+## Sending Friend Request to User
+
+Unless made public, you must be friends with another user in order to view their personal calendar. 
+
+To add a friend, start by navigating to the search page.
+
+Click on the text box and begin typing in their username.
+
+A link should pop up if there is a username that matches what you typed.
+
+Click on that link to navigate to that user's profile.
+
+Click on 'Add Friend'.
+
+That user will receive a notification about the new friend request. You will receive a notification once the user accepts the request.
