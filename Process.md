@@ -85,3 +85,14 @@ To respond to request, open the Free Time app.
 Click on the 'Notifications' icon.
 
 Your new request should appear on that page. Choose either 'Accept' or 'Decline' to respond.
+
+
+## Removing a User from your Friends List
+
+Click on the 'friends' icon to view your list of friends.
+
+Search for the user you'd like to remove for your list of friends. 
+
+Click on their name to navigate to their profile. 
+
+Select 'Remove from Friends'
