@@ -45,7 +45,7 @@ You will be directed to your personal calendar where your time block should now 
 
 An event is an appointment that you set on your personal calendar. You can invite other users to be included in the event.
 
-There are two ways to create a new event:
+There are two ways to begin creating a new event:
 
 1. Click the '+' button on the view and select 'New Event'.
 2. Click on one of your friend's _free blocks_ and select 'New Event'
