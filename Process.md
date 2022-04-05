@@ -1,6 +1,6 @@
 # Process of Accessing and Using _Free Time_ Features 
 
-## Create Account
+## Creating an Account
 
 When the _Free Time_ app is initially opened, assuming an existing session isn't still active, you will be presented with the choice to either login to an existing account or create a new one. 
 
@@ -13,7 +13,7 @@ Once all the necessary fields are filled in, select 'Create Account' to finish c
 Once the account is created, you will be directed to the 'Log-in' screen.
 
 
-## Login
+## Logging In
 
 When the _Free Time_ app is initially opened, assuming an existing session isn't still active, you will be presented with the choice to either login to an existing account or create a new one. 
 
@@ -39,3 +39,21 @@ Select the time you'd like the _free block_ to start and the time you'd like it 
 Fill remaining optional inputs and select 'Add Time Block'.
 
 You will be directed to your personal calendar where your time block should now be visible.
+
+
+## Creating an Event
+
+An event is an appointment that you set on your personal calendar. You can invite other users to be included in the event.
+
+There are two ways to create a new event:
+
+1. Click the '+' button on the view and select 'New Event'.
+2. Click on one of your friend's _free blocks_ and select 'New Event'
+
+Afterwards, fill in all the information about the event: Event title, starting date and time of the event, ending date and time of the event, description of the event, location of the event, etc.
+
+Under 'attendees', search and add any other users you'd like to add to the event.
+
+Finish creating the event by clicking 'Create Event'.
+
+The attendees that were invited will be notified of the new event. You will receive a notification once they accept or deny attending the event.
