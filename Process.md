@@ -74,3 +74,14 @@ Click on that link to navigate to that user's profile.
 Click on 'Add Friend'.
 
 That user will receive a notification about the new friend request. You will receive a notification once the user accepts the request.
+
+
+## Accepting/Declining a Friend Request
+
+Once a friend request is sent to you, you will receive a push notification to notify you about the request.
+
+To respond to request, open the Free Time app.
+
+Click on the 'Notifications' icon.
+
+Your new request should appear on that page. Choose either 'Accept' or 'Decline' to respond.
